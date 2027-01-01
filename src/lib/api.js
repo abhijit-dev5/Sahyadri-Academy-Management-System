@@ -3,7 +3,7 @@ import axios from 'axios';
 // Base URL of the backend API.
 // - During development (npm run dev) it talks to the local Express server.
 // - In production build mode it uses the same origin the app is served from.
-export const API_BASE_URL = "https://sahyadri-academy-management-system.vercel.app/"
+export const API_BASE_URL = "https://sahyadri-academy-management-system.vercel.app"
   // import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 const api = axios.create({
