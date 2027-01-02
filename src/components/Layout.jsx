@@ -34,7 +34,7 @@ export default function Layout({ currentPage, onNavigate, children }) {
         <div className="brand">
           <i className="bi bi-shield-fill-check" />
           <div>
-            <div className="title">Library &amp; Defence Academy</div>
+            <div className="title">Sahyadri Academy </div>
             <div className="subtitle">Management System</div>
           </div>
         </div>
